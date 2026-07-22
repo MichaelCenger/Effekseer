@@ -159,6 +159,11 @@
     <ClCompile Include="Dev\Cpp\EffekseerRendererCommon\EffekseerRendererCommon\ModelLoader.cpp" />
     <ClCompile Include="Dev\Cpp\EffekseerRendererCommon\EffekseerRendererCommon\TextureLoader.cpp" />
     <ClCompile Include="Dev\Cpp\EffekseerRendererCommon\EffekseerRendererCommon\VertexBuffer.cpp" />
+    <!-- Material compiler: only the HLSL source GENERATOR. The per-API compilers next to it
+         (DirectX11/..., Vulkan/...) are deliberately excluded - they link d3dcompiler/glslang to
+         produce bytecode, and Raidlead compiles the generated HLSL with SDL_shadercross instead. -->
+    <ClCompile Include="Dev\Cpp\EffekseerMaterialCompiler\Common\ShaderGeneratorCommon.cpp" />
+    <ClCompile Include="Dev\Cpp\EffekseerMaterialCompiler\HLSLGenerator\ShaderGenerator.cpp" />
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="Dev\Cpp\Effekseer\Effekseer.Modules.h" />
@@ -310,6 +315,8 @@
     <ClInclude Include="Dev\Cpp\EffekseerRendererCommon\EffekseerRendererCommon\TextureLoader.h" />
     <ClInclude Include="Dev\Cpp\EffekseerRendererCommon\EffekseerRendererCommon\TrailRenderer.h" />
     <ClInclude Include="Dev\Cpp\EffekseerRendererCommon\EffekseerRendererCommon\VertexBuffer.h" />
+    <ClInclude Include="Dev\Cpp\EffekseerMaterialCompiler\Common\ShaderGeneratorCommon.h" />
+    <ClInclude Include="Dev\Cpp\EffekseerMaterialCompiler\HLSLGenerator\ShaderGenerator.h" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets" />
