@@ -64,3 +64,6 @@ Script/__pycache__/aceutils.cpython-37.pyc
 Tool/fbxsdk
 
 EffekseerTool/
+# Effekseer_static.vcxproj build output (Raidlead)
+Bin/
+Intermediate/
